@@ -1,0 +1,113 @@
+div.top-img {
+
+    background-image: url(./bac.jpg);
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+
+
+
+
+
+
+}
+
+@media (width < 1000px) {
+    div.top-img {
+        background-position: left;
+    }
+}
+
+main section.products.flex{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5rem 5rem;
+
+}
+
+
+section.content {
+    font-size: 2rem;
+    position: absolute;
+    top: 45%;
+
+    transform: translateY(-50%);
+    margin-left: 10%;
+
+    .lifestyle {
+        text-transform: uppercase;
+        font-size: 1.7rem;
+
+    }
+
+    .men {
+        margin-top: 0.7rem;
+        font-weight: bold;
+    }
+
+    .sale {
+        margin-block: 0.5rem;
+        font-weight: bold;
+
+    }
+
+    .sale span {
+        color: crimson;
+        margin-left: 1.5rem;
+
+
+
+    }
+
+    botton {
+        background-color: black;
+        color: #fff;
+        margin-top: 0.9em;
+        font-size: 0.9rem;
+        border-radius: 3px;
+        
+        padding: 0.6rem 1.6rem;
+
+
+
+
+
+    }
+
+
+}
+
+button.add-to-cart{
+  background-color: black;
+        color: #fff;
+        margin-top: 0.9em;
+        font-size: 15px;
+        border-radius: 20px;
+    
+        padding: 0.6rem 1.6rem;
+    
+
+
+}
+
+.price{
+
+color: rgb(56, 31, 20);
+background-color: rgb(159, 136, 119);
+font-size: larger;
+font-weight: bolder;
+
+
+}
+
+.recommended{
+color:#fff;
+
+justify-content: center;
+
+    background-color: rgb(96 65 52);
+    display: flex;
+
+}

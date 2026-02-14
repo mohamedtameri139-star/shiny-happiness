@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./shop.css" />
+    <link rel="stylesheet" href="header.css" />
+    <link rel="stylesheet" href="./index.css" />
+    <script src="shop.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>Document</title>
+</head>
+
+<body>
+
+
+
+    <div class="top-img">
+
+
+        <header class="flex">
+
+            <div class="logo">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span style="font-weight: bold">MTR</span>
+
+                <p style="letter-spacing: 0.5px">Shoppig</p>
+            </div>
+
+            <div class="links">
+
+                <a style="position:relative ;" class="Card" href="">
+                    <i class="fa-utility-fill fa-semibold fa-cart-shopping"></i>
+                    $0.00
+                    <span class="products-number">2</span>
+
+
+
+
+                    <a class="Sign-in" href="">
+                        <i class="fa-solid fa-right-to-bracket"></i>
+                        Sign-in</a>
+                    <a class="register" href="">
+                        <i class="fa-solid fa-user-plus"></i>
+                        Register</a>
+
+            </div>
+
+
+
+
+        </header>
+
+
+
+        <section class="content">
+
+            <p class="lifestyle">lifestyle Collection</p>
+            <p class="men">MEN</p>
+            <p class="sale">SALE UP TO <span>40% OFF</span></p>
+            <p class="free-shopping">Get Free Sopping on orders over $99.00</p>
+            <botton>Shop Now</botton>
+
+
+
+
+        </section>
+
+    </div>
+
+    <main>
+        <h1 id="recommended" class="recommended">
+            Hellow,Im Mohamed Tamer
+      
+       <script>
+       
+       
+       window.onload = function () {
+
+    let text = document.getElementById("recommended");
+
+    let dir = 1;  
+    let pos = 0;   
+
+    setInterval(function () {
+        pos += dir;
+
+        text.style.transform = "translateX(" + pos + "px)";
+
+        if (pos >= 20 || pos <= -20) {
+            dir *= -1;
+        }
+
+    }, 30);
+
+        };
+    </script>
+
+        
+        </h1>
+
+        <section class="products flex">
+
+            <article class="Card">
+
+                <a href="">
+                    <img width="266" src="./1.png" alt="srcset">
+                </a>
+                <div style="width: 266px" class="content">
+
+                    <h1 class="title">Product Title</h1>
+                    <p class="description">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis nihil maiores dolor vitae
+                        facilis, fugiat aperiam doloribus exercitationem mollitia veritatis, eos amet quis ad vel?
+                        Praesentium quae dolorem eum voluptas?
+                    </p>
+
+                    <div class="price">$200</div>
+                    <button class="add-to-cart">
+                        Add To Cart
+                    </button>
+                </div>
+
+
+
+            </article>
+
+
+
+
+            <article class="Card">
+
+                
+                    <img width="266" src="./2.webp" alt="">
+                </a>
+                <div style="width: 266px" class="content">
+                    <h1 class="title">Product Title</h1>
+                    <p class="description">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta a ullam omnis nobis. Voluptatibus
+                        doloribus tempora id hic quam consequatur suscipit laboriosam eligendi earum illum aliquid,
+                        porro, voluptatum consectetur molestias.
+                    </p>
+                    <div class="price">$200</div>
+                    <button class="add-to-cart">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </article>
+
+
+
+
+
+
+
+
+
+
+
+
+            <article class="Card">
+
+                <a href="">
+                    <img width="266" src="./3.webp" alt="srcset">
+                </a>
+                <div style="width: 266px" class="content">
+                    <h1 class="title">Product Title</h1>
+                    <p class="description">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis officia iure earum quos vero nam
+                        id, sunt, rerum cupiditate tenetur doloremque! Nam dicta a, excepturi magni ad sapiente
+                        assumenda aperiam?
+                    </p>
+
+                    <div class="price">$200</div>
+                    <button class="add-to-cart">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </article>
+
+
+
+
+
+
+
+
+
+            <article class="Card">
+
+                <a href="">
+                    <img width="266" src="./4.webp" alt="">
+                </a>
+                <div style="width: 266px" class="content">
+                    <h1 class="title">Product Title</h1>
+                    <p class="description">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam et vitae culpa saepe cum quo
+                        reprehenderit sapiente at voluptates soluta, enim commodi! Culpa aliquid asperiores cupiditate,
+                        quam et animi soluta!
+                    </p>
+
+                    <div class="price">$200</div>
+                    <button class="add-to-cart">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </article>
+
+
+
+
+
+
+
+        </section>
+    </main>
+
+</body>
+
+</html>
